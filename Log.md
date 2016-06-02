@@ -4,7 +4,10 @@ Project log
 Timeline
 --------
 
-1. See what's available on the market regarding auto-scalers
+### 1. See what's available on the market regarding auto-scalers
+
+- [Autoscaler based on Marathon (DC/OS)](https://github.com/mesosphere/marathon-autoscale)
+- [SwarmScale](https://github.com/ankushagarwal/global-hack-day-3/tree/master/scaleswarm)
 
 ### 2. Deploy RancherOS on amazon EC2
 
@@ -52,11 +55,6 @@ Tech stack overview
 ### Affinity stack
 
 - CoreOS+Kubernetes+etcd
-
-### Other scaler to learn from
-
-- [Autoscaler based on Marathon (DC/OS)](https://github.com/mesosphere/marathon-autoscale)
-- [SwarmScale](https://github.com/ankushagarwal/global-hack-day-3/tree/master/scaleswarm)
 
 Ideas
 -----
