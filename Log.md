@@ -48,6 +48,23 @@ _Not done yet_
 
 _Not done yet_
 
+### 3. Define base architecture 
+
+```
+  +-----------+
+  |   Scaler  |--- (spawn nodes)
+  +-----+-----+
+        |
+        |              [NODE_1]
++---------------+     /
+| Load balancer |----+ - [NODE_2]
++-------+-------+     \ 
+        |             [NODE_3]
+  +-----+-----+
+  | Core node |
+  +-----------+
+```
+
 Tech stack overview
 -----------------
 
