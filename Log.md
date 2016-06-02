@@ -6,8 +6,8 @@ Timeline
 
 ### 1. See what's available on the market regarding auto-scalers
 
-- [Autoscaler based on Marathon (DC/OS)](https://github.com/mesosphere/marathon-autoscale)
-- [SwarmScale](https://github.com/ankushagarwal/global-hack-day-3/tree/master/scaleswarm)
+- **PoC** [Autoscaler based on Marathon (DC/OS)](https://github.com/mesosphere/marathon-autoscale)
+- **PoC** [SwarmScale](https://github.com/ankushagarwal/global-hack-day-3/tree/master/scaleswarm)
 
 ### 2. Deploy RancherOS on amazon EC2
 
@@ -36,6 +36,8 @@ STATEREASON	pending	pending
 
 
 ### 3. Deploy DC/OS
+
+DC/OS setup to AWS is descibed [here](https://docs.mesosphere.com/archived-dcos-enterprise-edition/installing-enterprise-edition-1-5/cloud/aws-2/) and use a [template](https://downloads.dcos.io/dcos/EarlyAccess/aws.html) on CloudFormation.
 
 Tech stack overview
 -----------------
