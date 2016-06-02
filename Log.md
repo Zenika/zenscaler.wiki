@@ -9,7 +9,9 @@ Timeline
 - **PoC** [Autoscaler based on Marathon (DC/OS)](https://github.com/mesosphere/marathon-autoscale)
 - **PoC** [SwarmScale](https://github.com/ankushagarwal/global-hack-day-3/tree/master/scaleswarm)
 
-### 2. Deploy RancherOS on amazon EC2
+### 2. Deployment
+
+#### Deploy RancherOS on amazon EC2
 
 - Reference image is `ami-58fe0238` on `us-west-2` (Oregon)
 - Create security group `sg-65884803` named `zscaler-test`
@@ -18,7 +20,7 @@ Timeline
 
 CLI used: `aws ec2 run-instances --image-id ami-58fe0238 --count 1 --instance-type t2.small --security-groups zscaler-test`
 
-Sample [text] return:
+Sample `text` return:
 ```
 small --security-groups zscaler-test
 301517625970	r-c936e20d
@@ -35,9 +37,13 @@ STATEREASON	pending	pending
 ```
 
 
-### 3. Deploy DC/OS
+#### Deploy DC/OS
 
 DC/OS setup to AWS is descibed [here](https://docs.mesosphere.com/archived-dcos-enterprise-edition/installing-enterprise-edition-1-5/cloud/aws-2/) and use a [template](https://downloads.dcos.io/dcos/EarlyAccess/aws.html) on CloudFormation.
+
+_Not done yet_
+
+#### Deploy CoreOS+Kubernetes
 
 Tech stack overview
 -----------------
