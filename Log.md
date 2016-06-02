@@ -15,13 +15,11 @@ Timeline
 
 - Reference image is `ami-58fe0238` on `us-west-2` (Oregon)
 - Create security group `sg-65884803` named `zscaler-test`
-- Deploy RancherOS using webui + Rancher [OK]
-- Deploy RancherOS using aws-cli
+- Deploy RancherOS using webui + Rancher
+- Deploy RancherOS using `aws-cli`
 
-CLI used: `aws ec2 run-instances --image-id ami-58fe0238 --count 1 --instance-type t2.small --security-groups zscaler-test`
-
-Sample `text` return:
 ```
+$ aws ec2 run-instances --image-id ami-58fe0238 --count 1 --instance-type t2.small --security-groups zscaler-test
 small --security-groups zscaler-test
 301517625970	r-c936e20d
 INSTANCES	0	x86_64		False	xen	ami-58fe0238	i-18e503b7	t2.small	2016-06-02T14:03:36.000Z	ip-172-31-35-166.us-west-2.compute.internal	172.31.35.166		/dev/sda1ebs	True		subnet-79e9511c	hvm	vpc-1b7add7e
@@ -36,14 +34,19 @@ STATE	0	pending
 STATEREASON	pending	pending
 ```
 
-
 #### Deploy DC/OS
 
-DC/OS setup to AWS is descibed [here](https://docs.mesosphere.com/archived-dcos-enterprise-edition/installing-enterprise-edition-1-5/cloud/aws-2/) and use a [template](https://downloads.dcos.io/dcos/EarlyAccess/aws.html) on CloudFormation.
+DC/OS setup to AWS is described [here](https://docs.mesosphere.com/archived-dcos-enterprise-edition/installing-enterprise-edition-1-5/cloud/aws-2/) and use a [template](https://downloads.dcos.io/dcos/EarlyAccess/aws.html) on CloudFormation.
 
 _Not done yet_
 
 #### Deploy CoreOS+Kubernetes
+
+_Not done yet_
+
+#### Deploy basic CentOS/Debian + swarm
+
+_Not done yet_
 
 Tech stack overview
 -----------------
