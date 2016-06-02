@@ -1,6 +1,15 @@
 Project log
 ===========
 
+Scheduler should be capable of:
+
+- allocate nodes
+- dis-allocate nodes
+- gather metrics
+- have a policy/rule
+
+Apparently nodes are going to be dependent of the underling platform.
+
 Timeline
 --------
 
