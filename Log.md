@@ -70,14 +70,14 @@ Tech stack overview
 
 ### Roles
 
-- Bare stuff: AWS, baremetal, DO, VMs
-- OSs: RancherOS, CoreOS, DC/OS, debian, CentOS 7
-- Deployment: Ansible
-- Infra management: Rancher, Apache Meso, Kuberneties, Docker swarm
-- Service management: etcd, zookeeper
-- Task management/Scheduler: Marathon, Tectonic
-- Proxy: træfik, HAProxy, nginx
-- Storage: [Torus]
+- **Bare stuff** AWS, baremetal, DO, VMs
+- **OSs** RancherOS, CoreOS, DC/OS, debian, CentOS 7
+- **Deployment** Ansible
+- **Infra management** Rancher, Apache Meso, Kuberneties, Docker swarm
+- **Service management** etcd, zookeeper
+- **Task management/Scheduler** Marathon
+- **Proxy** træfik, HAProxy, nginx
+- **Storage** Torus (beta)
 
 
 ### Affinity stack
