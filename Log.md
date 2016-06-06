@@ -53,9 +53,9 @@ _Not done yet_
 
 _Not done yet_
 
-#### Deploy basic CentOS/Debian + swarm
+#### Deploy basic Debian + swarm
 
-_Not done yet_
+__In progress__. Got an (untested) [reference](https://github.com/halfa/aws-docker-swarm-cluster-deployer).
 
 ### 3. Define base architecture 
 
