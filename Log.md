@@ -55,8 +55,8 @@ _Not done yet_
 
 #### Deploy basic Debian + swarm
 
-__Done__. Got an (untested) [reference](https://github.com/halfa/aws-docker-swarm-cluster-deployer).
-See `zscaler/deploy/swarm`.
+Got an (untested) [reference](https://github.com/halfa/aws-docker-swarm-cluster-deployer).
+__Done__, see `zscaler/deploy/swarm`.
 
 ### 3. Define base architecture 
 
