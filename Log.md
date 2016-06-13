@@ -51,12 +51,13 @@ _Not done yet_
 
 #### Deploy CoreOS+Kubernetes
 
-_Not done yet_
+- __Done__ using [the official coreOS repo for AWS](https://github.com/coreos/coreos-kubernetes) (you'll need [kubectl](https://github.com/kubernetes/kubernetes/blob/d28a6656aeabe983c0034a2447525ca23f24266c/docs/getting-started-guides/aws/kubectl.md))
+- Also a __WIP__ as an ansible script in `zscaler/deploy/kubernetes`
 
 #### Deploy basic Debian + swarm
 
-Got an (untested) [reference](https://github.com/halfa/aws-docker-swarm-cluster-deployer).
-__Done__, see `zscaler/deploy/swarm`.
+- Got an (untested) [reference](https://github.com/halfa/aws-docker-swarm-cluster-deployer).
+- Otherwise __done__ locally, see `zscaler/deploy/swarm`.
 
 ### 3. Define base architecture 
 
