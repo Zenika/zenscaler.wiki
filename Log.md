@@ -47,7 +47,7 @@ STATEREASON	pending	pending
 
 DC/OS setup to AWS is described [here](https://docs.mesosphere.com/1.7/administration/installing/cloud/aws/) and use a [template](https://downloads.dcos.io/dcos/EarlyAccess/aws.html) on CloudFormation.
 
-_Not done yet_
+__Tested__
 
 #### Deploy CoreOS+Kubernetes
 
