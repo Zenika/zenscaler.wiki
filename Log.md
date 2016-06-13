@@ -45,7 +45,7 @@ STATEREASON	pending	pending
 
 #### Deploy DC/OS
 
-DC/OS setup to AWS is described [here](https://docs.mesosphere.com/archived-dcos-enterprise-edition/installing-enterprise-edition-1-5/cloud/aws-2/) and use a [template](https://downloads.dcos.io/dcos/EarlyAccess/aws.html) on CloudFormation.
+DC/OS setup to AWS is described [here](https://docs.mesosphere.com/1.7/administration/installing/cloud/aws/) and use a [template](https://downloads.dcos.io/dcos/EarlyAccess/aws.html) on CloudFormation.
 
 _Not done yet_
 
