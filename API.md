@@ -1,3 +1,18 @@
+The API listen by default on `:3000`. Use the `-l` option to set the listening address and port.
+
+For obvious security reasons, adding command probes via the API is forbidden by default. If you really want to use this feature you can force it using the `--allow-cmd-probe` flag at startup.
+
+Summary
+-----
+
+URL                | HTTP verb | Description
+-------------------|-----------|------
+/v1/scalers        | GET       | List scalers
+/v1/scalers        | POST      | Create scaler
+/v1/scalers/:name  | GET       | Describe scalers
+/v1/rules          | GET       | List rules
+/v1/rules          | POST      | Create rule
+/v1/rules/:name    | GET       | Describe rules
 
 ### Examples
 
