@@ -2,8 +2,7 @@ The API listen by default on `:3000`. Use the `-l` option to set the listening a
 
 For obvious security reasons, adding command probes via the API is forbidden by default. If you really want to use this feature you can force it using the `--allow-cmd-probe` flag at startup.
 
-Summary
------
+### Summary
 
 URL                | HTTP verb | Description
 -------------------|-----------|------
