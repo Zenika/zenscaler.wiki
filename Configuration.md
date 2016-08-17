@@ -13,10 +13,6 @@ zscaler configuration file is divided into 3 parts.
 ```YAML
 orchestrator:
     engine: "docker"                   # only docker is supported ATM
-    endpoint: "tcp://localhost:2376"   # optionnal, default to unix socket
-    tls-cacert: "ca.pem"               # if using TLS
-    tls-cert: "cert.pem"
-    tls-key: "key.pem"
 scalers:                               # scaler section
     whoami-compose:                    # custom id
         type: "docker-compose"         # what do we use to scale the service ?
