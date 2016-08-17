@@ -4,14 +4,19 @@ Alternatively, configuration can be altered at run-time using the [API](https://
 
 ### Configuration file
 zscaler configuration file is divided into 3 parts.
-* `endpoint` specify the targeted orchestrator. A zscaler instance manager only one orchestrator.
-* `scalers` list and name all the configured scalers. A [scaler](https://github.com/Zenika/zscaler/wiki/scalers) define how a specific service will be updated and can be used by multiple rules. Available backends for scalers are **docker-compose** and **docker-service**.
+* `orchestrator` specify the targeted orchestrator. A zscaler instance manage only one orchestrator.
+* `scalers` list and name all the configured scalers. A [scaler](https://github.com/Zenika/zscaler/wiki/scalers) define how a specific service will be updated and **can be used by multiple rules**. Available backends for scalers are **docker-compose** and **docker-service**.
 * `rules` list and name all rules. A [rule](https://github.com/Zenika/zscaler/wiki/rules) is defined by a related scaler, up and down conditions and corresponding [probe](https://github.com/Zenika/zscaler/wiki/probes).
 
 ### Example
 
 ```YAML
-endpoint: "unix:///var/run/docker.sock"
+orchestrator:
+    engine: "docker"                   # only docker is supported ATM
+    endpoint: "tcp://localhost:2376"   # optionnal, default to unix socket
+    tls-cacert: "ca.pem"               # if using TLS
+    tls-cert: "cert.pem"
+    tls-key: "key.pem"
 scalers:                               # scaler section
     whoami-compose:                    # custom id
         type: "docker-compose"         # what do we use to scale the service ?
