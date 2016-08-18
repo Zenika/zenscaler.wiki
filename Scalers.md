@@ -11,8 +11,9 @@ You must have `docker-compose` in your path.
 scalers:
   scaler-custom-name:
     type: "docker-compose"
-    target: "whoami"
-    config: "docker-compose.yaml"
+    project: "traefik"            # usually the name of the folder your started compose into
+    target: "whoami"              # service to scale as named in the compose file
+    config: "docker-compose.yaml" # path to the config file
 ```
 
 ### docker-service
