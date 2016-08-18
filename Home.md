@@ -6,8 +6,8 @@ zscaler is not intended to replace a monitoring tool. Probe sourcing is kept to 
 ### Limitations 
 Currently, the only supported target is the docker engine.
 
-Try it out !
-------------
+### Try it out !
+
 Clone the repository in your `$GOPATH` or anywhere
 ```BASH
 git clone --depth=1 git@github.com:Zenika/zscaler.git
