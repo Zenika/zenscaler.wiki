@@ -6,11 +6,25 @@ zscaler is not intended to replace a monitoring tool. Probe sourcing is kept to 
 ### Limitations 
 Currently, the only supported target is the docker engine.
 
+Try it out !
+------------
+Clone the repository in your `$GOPATH` or anywhere
+```BASH
+git clone --depth=1 git@github.com:Zenika/zscaler.git
+```
+Build it
+```BASH
+$ make docker # build in docker and create docker image
+```
+Run an example with træfik on Docker
+```BASH
+$ cd ./examples/docker-compose/traefik && docker-compose up
+```
+
 ### Test it
 ```BASH
 while true
 do
-curl -H Host:whoami.docker.localhost http://localhost/burn
-sleep 0.5
+curl -H Host:whoami.docker.localhost http://localhost/
 done
 ```
