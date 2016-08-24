@@ -10,13 +10,15 @@ You must have `docker-compose` in your path.
 ```YAML
 scalers:
   scaler-custom-name:
-    type: "docker-compose"
+    type: "docker-compose-cmd"
     # project: usually the name of the folder your started compose into
     project: "traefik"
     # target: service to scale as named in the compose file
     target: "whoami"
     # config: path to the config file
     config: "docker-compose.yaml"
+    upper_count_limit: 0 # default, 0 mean unlimited
+    lower_count_limit: 1 # default
 ```
 
 ### docker-service
@@ -33,4 +35,6 @@ scalers:
   scaler-custom-name:
     type: "docker-service"
     service: "helloworld"
+    upper_count_limit: 0 # default, 0 mean unlimited
+    lower_count_limit: 1 # default
 ```
