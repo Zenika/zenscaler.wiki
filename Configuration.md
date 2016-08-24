@@ -5,7 +5,7 @@ Alternatively, configuration can be altered at run-time using the [API](https://
 ### Configuration file
 zscaler configuration file is divided into 3 parts.
 * `orchestrator` specify the targeted orchestrator. A zscaler instance manage only one orchestrator.
-* `scalers` list and name all the configured scalers. A [scaler](https://github.com/Zenika/zscaler/wiki/scalers) define how a specific service will be updated and **can be used by multiple rules**. Available backends for scalers are **docker-compose** and **docker-service**.
+* `scalers` list and name all the configured scalers. A [scaler](https://github.com/Zenika/zscaler/wiki/scalers) define how a specific service will be updated and **can be used by multiple rules**. Available backends for scalers are **docker-compose-cmd** and **docker-service**.
 * `rules` list and name all rules. A [rule](https://github.com/Zenika/zscaler/wiki/rules) is defined by a related scaler, up and down conditions and corresponding [probe](https://github.com/Zenika/zscaler/wiki/probes).
 
 ### Example
@@ -15,7 +15,7 @@ orchestrator:
     engine: "docker"                   # only docker is supported ATM
 scalers:                               # scaler section
     whoami-compose:                    # custom id
-        type: "docker-compose"         # what do we use to scale the service ?
+        type: "docker-compose-cmd"     # what do we use to scale the service ?
         target: "whoami"               # parameter for docker-compose
         config: "docker-compose.yaml"  # parameter for docker-compose
     whoami2-compose:
