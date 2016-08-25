@@ -1,12 +1,12 @@
-zscaler can be configured via a YAML file named `config.yaml` found in the working directory. This file is parsed at startup and any error is reported, issuing a log and exiting the program. Sample configuration files can be found under the `examples/` directory of project repository.
+zenscaler can be configured via a YAML file named `config.yaml` found in the working directory. This file is parsed at startup and any error is reported, issuing a log and exiting the program. Sample configuration files can be found under the `examples/` directory of project repository.
 
-Alternatively, configuration can be altered at run-time using the [API](https://github.com/Zenika/zscaler/wiki/API).
+Alternatively, configuration can be altered at run-time using the [API](https://github.com/Zenika/zenscaler/wiki/API).
 
 ### Configuration file
-zscaler configuration file is divided into 3 parts.
-* `orchestrator` specify the targeted orchestrator. A zscaler instance manage only one orchestrator.
-* `scalers` list and name all the configured scalers. A [scaler](https://github.com/Zenika/zscaler/wiki/scalers) define how a specific service will be updated and **can be used by multiple rules**. Available backends for scalers are **docker-compose-cmd** and **docker-service**.
-* `rules` list and name all rules. A [rule](https://github.com/Zenika/zscaler/wiki/rules) is defined by a related scaler, up and down conditions and corresponding [probe](https://github.com/Zenika/zscaler/wiki/probes).
+zenscaler configuration file is divided into 3 parts.
+* `orchestrator` specify the targeted orchestrator. A zenscaler instance manage only one orchestrator.
+* `scalers` list and name all the configured scalers. A [scaler](https://github.com/Zenika/zenscaler/wiki/scalers) define how a specific service will be updated and **can be used by multiple rules**. Available backends for scalers are **docker-compose-cmd** and **docker-service**.
+* `rules` list and name all rules. A [rule](https://github.com/Zenika/zenscaler/wiki/rules) is defined by a related scaler, up and down conditions and corresponding [probe](https://github.com/Zenika/zenscaler/wiki/probes).
 
 ### Example
 

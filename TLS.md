@@ -1,4 +1,4 @@
-zscaler support TLS connections to the orchestrator. Configuration file look like this:
+zenscaler support TLS connections to the orchestrator. Configuration file look like this:
 ```YAML
 orchestrator:
     endpoint: "tcp://localhost:2376"   # optionnal, default to unix socket

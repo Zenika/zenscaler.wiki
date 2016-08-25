@@ -1,4 +1,4 @@
-zscaler is not a monitoring tool: in the best case, probe data should be sourced from a monitoring server and not directly from the target to avoid duplication. Still, some interesting implementations are built-in for convenience and as implementation examples.
+zenscaler is not a monitoring tool: in the best case, probe data should be sourced from a monitoring server and not directly from the target to avoid duplication. Still, some interesting implementations are built-in for convenience and as implementation examples.
 
 Probes are defined under the `rules:rule-name` part and identified by a tree-like string, such as `probe-type.specific-required.optional-parameter`. A probe can require other arguments: these should be set at the same level.
 

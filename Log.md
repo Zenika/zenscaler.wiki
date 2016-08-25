@@ -23,22 +23,22 @@ Timeline
 #### Deploy RancherOS on amazon EC2
 
 - Reference image is `ami-58fe0238` on `us-west-2` (Oregon)
-- Create security group `sg-65884803` named `zscaler-test`
+- Create security group `sg-65884803` named `zenscaler-test`
 - Deploy RancherOS using webui + Rancher
 - Deploy RancherOS using `aws-cli`
 
 ```
-$ aws ec2 run-instances --image-id ami-58fe0238 --count 1 --instance-type t2.small --security-groups zscaler-test
-small --security-groups zscaler-test
+$ aws ec2 run-instances --image-id ami-58fe0238 --count 1 --instance-type t2.small --security-groups zenscaler-test
+small --security-groups zenscaler-test
 301517625970	r-c936e20d
 INSTANCES	0	x86_64		False	xen	ami-58fe0238	i-18e503b7	t2.small	2016-06-02T14:03:36.000Z	ip-172-31-35-166.us-west-2.compute.internal	172.31.35.166		/dev/sda1ebs	True		subnet-79e9511c	hvm	vpc-1b7add7e
 MONITORING	disabled
 NETWORKINTERFACES		02:e4:81:7b:02:29	eni-e8b7cb92	301517625970	ip-172-31-35-166.us-west-2.compute.internal	172.31.35.166	True	in-use	subnet-79e9511c	vpc-1b7add7e
 ATTACHMENT	2016-06-02T14:03:36.000Z	eni-attach-7ea2bb89	True	0	attaching
-GROUPS	sg-65884803	zscaler-test
+GROUPS	sg-65884803	zenscaler-test
 PRIVATEIPADDRESSES	True	ip-172-31-35-166.us-west-2.compute.internal	172.31.35.166
 PLACEMENT	us-west-2b		default
-SECURITYGROUPS	sg-65884803	zscaler-test
+SECURITYGROUPS	sg-65884803	zenscaler-test
 STATE	0	pending
 STATEREASON	pending	pending
 ```
@@ -52,12 +52,12 @@ __Tested__
 #### Deploy CoreOS+Kubernetes
 
 - __Done__ using [the official coreOS repo for AWS](https://github.com/coreos/coreos-kubernetes) (you'll need [kubectl](https://github.com/kubernetes/kubernetes/blob/d28a6656aeabe983c0034a2447525ca23f24266c/docs/getting-started-guides/aws/kubectl.md))
-- Also a __WIP__ as an ansible script in `zscaler/deploy/kubernetes`
+- Also a __WIP__ as an ansible script in `zenscaler/deploy/kubernetes`
 
 #### Deploy basic Debian + swarm
 
 - Got an (untested) [reference](https://github.com/halfa/aws-docker-swarm-cluster-deployer).
-- Otherwise __done__ locally, see `zscaler/deploy/swarm`.
+- Otherwise __done__ locally, see `zenscaler/deploy/swarm`.
 
 ### 3. Define base architecture 
 

@@ -25,10 +25,10 @@ Syntax
 -----
 
 ### Related probe
-String parameter `probe`. See [the related wiki page](https://github.com/Zenika/zscaler/wiki/Probes) for available probes and parameters.
+String parameter `probe`. See [the related wiki page](https://github.com/Zenika/zenscaler/wiki/Probes) for available probes and parameters.
 
 ### Related scaler
-String parameter `scaler`. Must be defined beforehand, else the parser check will fail. See [the related wiki page](https://github.com/Zenika/zscaler/wiki/Scalers).
+String parameter `scaler`. Must be defined beforehand, else the parser check will fail. See [the related wiki page](https://github.com/Zenika/zenscaler/wiki/Scalers).
 
 ### Refresh rate
 Golang `time.Duration` parsable, parameter of `refresh`. Duration between each probe polling and rule update.
